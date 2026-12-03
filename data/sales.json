@@ -1,0 +1,22 @@
+{
+  "2026-11-17": {
+    "orders": 29,
+    "lines": [
+      {"item": "Sourdough loaf", "qty": 9, "amount": 63.00},
+      {"item": "Croissant", "qty": 26, "amount": 91.00},
+      {"item": "Blueberry muffin", "qty": 15, "amount": 48.75},
+      {"item": "Chocolate chip cookie", "qty": 33, "amount": 66.00},
+      {"item": "Birthday cake, 8-inch", "qty": 1, "amount": 48.00}
+    ]
+  },
+  "2026-11-18": {
+    "orders": 37,
+    "lines": [
+      {"item": "Sourdough loaf", "qty": 11, "amount": 77.00},
+      {"item": "Croissant", "qty": 30, "amount": 105.00},
+      {"item": "Blueberry muffin", "qty": 18, "amount": 58.50},
+      {"item": "Chocolate chip cookie", "qty": 40, "amount": 80.00},
+      {"item": "Birthday cake, 8-inch", "qty": 2, "amount": 96.00}
+    ]
+  }
+}

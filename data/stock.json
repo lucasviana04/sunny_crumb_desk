@@ -1,0 +1,10 @@
+{
+  "Sourdough loaf": {"qty_today": 14, "note": ""},
+  "Croissant": {"qty_today": 40, "note": ""},
+  "Almond croissant": {"qty_today": 0, "note": "Sold out today"},
+  "Blueberry muffin": {"qty_today": 22, "note": ""},
+  "Chocolate chip cookie": {"qty_today": 60, "note": ""},
+  "Cinnamon roll": {"qty_today": 0, "note": "Sold out today"},
+  "Gluten-free brownie": {"qty_today": 6, "note": ""},
+  "Birthday cake, 8-inch": {"qty_today": 3, "note": "Needs 48 hours notice for new orders"}
+}
